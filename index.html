@@ -192,28 +192,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <!-- Hero Product Showcase -->
-        <div class="flex flex-col gap-4 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-3">
+        <div class="flex flex-col gap-3 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-3">
           <div class="relative w-full aspect-4-5 rounded-lg overflow-hidden bg-soft-sand">
-            <img id="hero-product-img" src="./images/hero-5in1-white.PNG" alt="ATSAR Stempel Susun 5-in-1 warna Putih beserta botol tinta refill" class="w-full h-full object-cover transition-opacity duration-surface-enter ease-surface-enter">
+            <img id="hero-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrD8icklzjGs-pQh-b0KDJGJACwAT0-OGwkvu9pXsCK1f-4D12gU8p9ZWvfhLOgy1yfZ9X-QRnot-IsPujjPzwTN1L0w7MmrVfd0A7_yE9WuqEbKjGYMJdJp50zca_Zh-i8yADT1UF3FOnWavQzzIdUhUd3iGc24VR2Z_o4pqueG9l5nGFD21G-KMltHM9ksFRxQkpg27_oVl4NtQRpO-daV4JN4yV6Z9rMSxFxw-tMa6orVHcHmaO3O3g" alt="ATSAR Stempel Susun 5-in-1 warna Putih beserta botol tinta refill" class="w-full h-full object-cover">
             <div class="absolute top-3 left-3">
               <span class="inline-flex items-center gap-1 rounded-full bg-espresso text-light-on-primary px-3 py-1 font-label text-label-md">
                 <span class="material-symbols-outlined text-body-md text-muted-gold" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
                 <span data-design-text-token="label-md">5-in-1 + Refill</span>
               </span>
-            </div>
-          </div>
-
-          <!-- Interactive Color Variant Selector -->
-          <div class="flex flex-col items-center gap-2.5 pb-1">
-            <p id="hero-variant-label" data-design-text-token="label-md" class="font-label text-label-md text-espresso">
-              Varian Warna: Putih
-            </p>
-            <div class="flex items-center justify-center gap-3" role="radiogroup" aria-label="Pilih warna stempel 5-in-1">
-              <button type="button" role="radio" aria-checked="true" aria-label="Putih" data-color-name="Putih" data-img-src="./images/hero-5in1-white.PNG" data-select-val="susun-putih" class="hero-swatch w-9 h-9 rounded-full bg-swatch-white border border-light-outline-variant ring-2 ring-muted-gold ring-offset-2 transition-transform duration-state-change ease-state-change active:scale-95"></button>
-              <button type="button" role="radio" aria-checked="false" aria-label="Ungu / Lilac" data-color-name="Ungu / Lilac" data-img-src="./images/5in1-lilac.PNG" data-select-val="susun-lilac" class="hero-swatch w-9 h-9 rounded-full bg-swatch-lilac border border-light-outline-variant transition-transform duration-state-change ease-state-change active:scale-95"></button>
-              <button type="button" role="radio" aria-checked="false" aria-label="Hitam" data-color-name="Hitam" data-img-src="./images/5in1-black.PNG" data-select-val="susun-hitam" class="hero-swatch w-9 h-9 rounded-full bg-swatch-black border border-light-outline-variant transition-transform duration-state-change ease-state-change active:scale-95"></button>
-              <button type="button" role="radio" aria-checked="false" aria-label="Pink Pastel" data-color-name="Pink Pastel" data-img-src="./images/5in1-pink.PNG" data-select-val="susun-pink" class="hero-swatch w-9 h-9 rounded-full bg-swatch-pink border border-light-outline-variant transition-transform duration-state-change ease-state-change active:scale-95"></button>
-              <button type="button" role="radio" aria-checked="false" aria-label="Cokelat" data-color-name="Cokelat" data-img-src="./images/5in1-brown.PNG" data-select-val="susun-cokelat" class="hero-swatch w-9 h-9 rounded-full bg-swatch-brown border border-light-outline-variant transition-transform duration-state-change ease-state-change active:scale-95"></button>
             </div>
           </div>
         </div>
@@ -234,8 +220,23 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Varian 1 -->
           <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-4">
             <div class="w-full aspect-4-5 rounded-lg overflow-hidden bg-soft-sand">
-              <img src="./images/hero-5in1-white.PNG" alt="Stempel Susun 5-in-1 warna Cokelat dengan Tinta Refill ATSAR" class="w-full h-full object-cover">
+              <img id="susun-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrD8icklzjGs-pQh-b0KDJGJACwAT0-OGwkvu9pXsCK1f-4D12gU8p9ZWvfhLOgy1yfZ9X-QRnot-IsPujjPzwTN1L0w7MmrVfd0A7_yE9WuqEbKjGYMJdJp50zca_Zh-i8yADT1UF3FOnWavQzzIdUhUd3iGc24VR2Z_o4pqueG9l5nGFD21G-KMltHM9ksFRxQkpg27_oVl4NtQRpO-daV4JN4yV6Z9rMSxFxw-tMa6orVHcHmaO3O3g" alt="Stempel Susun 5-in-1 warna Putih dengan Tinta Refill ATSAR" class="w-full h-full object-cover transition-opacity duration-surface-enter ease-surface-enter">
             </div>
+
+            <!-- Interactive Color Swatches for Bundle 5-in-1 -->
+            <div class="flex items-center justify-between gap-2 px-1">
+              <span id="susun-variant-label" data-design-text-token="label-md" class="font-label text-label-md text-espresso">
+                Warna: Putih
+              </span>
+              <div class="flex items-center gap-2" role="radiogroup" aria-label="Pilih warna stempel 5-in-1">
+                <button type="button" role="radio" aria-checked="true" aria-label="Putih" data-color-name="Putih" data-img-src="./images/hero-5in1-white.jpg" data-select-val="susun-putih" class="susun-swatch w-6 h-6 rounded-full bg-swatch-white border border-light-outline-variant ring-2 ring-muted-gold ring-offset-1"></button>
+                <button type="button" role="radio" aria-checked="false" aria-label="Ungu / Lilac" data-color-name="Ungu / Lilac" data-img-src="./images/5in1-lilac.jpg" data-select-val="susun-lilac" class="susun-swatch w-6 h-6 rounded-full bg-swatch-lilac border border-light-outline-variant"></button>
+                <button type="button" role="radio" aria-checked="false" aria-label="Hitam" data-color-name="Hitam" data-img-src="./images/5in1-black.jpg" data-select-val="susun-hitam" class="susun-swatch w-6 h-6 rounded-full bg-swatch-black border border-light-outline-variant"></button>
+                <button type="button" role="radio" aria-checked="false" aria-label="Pink Pastel" data-color-name="Pink Pastel" data-img-src="./images/5in1-pink.jpg" data-select-val="susun-pink" class="susun-swatch w-6 h-6 rounded-full bg-swatch-pink border border-light-outline-variant"></button>
+                <button type="button" role="radio" aria-checked="false" aria-label="Cokelat" data-color-name="Cokelat" data-img-src="./images/5in1-brown.jpg" data-select-val="susun-cokelat" class="susun-swatch w-6 h-6 rounded-full bg-swatch-brown border border-light-outline-variant"></button>
+              </div>
+            </div>
+
             <header class="flex flex-col gap-1">
               <div class="flex items-center justify-between gap-2">
                 <span class="inline-flex items-center rounded-full bg-light-secondary-container px-2.5 py-0.5 font-label text-label-md text-light-on-secondary-container">
@@ -286,7 +287,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
 
             <footer>
-              <a href="#order-section" data-select-package="susun-putih" class="choose-package-btn w-full inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary py-3 px-5 font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-95">
+              <a id="susun-choose-btn" href="#order-section" data-select-package="susun-putih" class="choose-package-btn w-full inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary py-3 px-5 font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-95">
                 <span data-design-text-token="label-lg">Pilih Stempel Susun 5-in-1 (Rp 129.000)</span>
               </a>
             </footer>
@@ -295,7 +296,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Varian 2 -->
           <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-4">
             <div class="w-full aspect-4-5 rounded-lg overflow-hidden bg-soft-sand">
-              <img id="single-product-img" src="./images/single-brown.PNG" alt="Stempel Single ATSAR dengan Pouch Kanvas Eksklusif dan Tinta Refill" class="w-full h-full object-cover">
+              <img id="single-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrD7tj13-G4QyGgDfA7dlUsCNyLo_W5cpLU0jKjlS8u2wXwR7BBootFUcCjNnij2I02sgf-uDEezmg-CyQEJ77z8-zQUEpMlkVx281nzp1C45dQbGhIR2kgDAaiQwO9fuk9aeiqj4vLH9SakNlI9H4nF024Zi57dFoazJ4-VDzQRc4YIBteRjCjMaglRFX6fnZLFpSsRWRPO3VsebsE9kvLA_ARTcFxcmgped8IcDsQWleefDgrHKA" alt="Stempel Single ATSAR dengan Pouch Kanvas Eksklusif dan Tinta Refill" class="w-full h-full object-cover">
             </div>
 
             <!-- Interactive Mini Swatches for Single Stamp -->
@@ -304,11 +305,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 Warna: Cokelat
               </span>
               <div class="flex items-center gap-2" role="radiogroup" aria-label="Pilih warna stempel single">
-                <button type="button" role="radio" aria-checked="false" aria-label="Pink" data-color-name="Pink Pastel" data-img-src="./images/single-pink.PNG" data-select-val="single-pink" class="single-swatch w-6 h-6 rounded-full bg-swatch-pink border border-light-outline-variant"></button>
-                <button type="button" role="radio" aria-checked="false" aria-label="Ungu" data-color-name="Ungu" data-img-src="./images/single-purple.PNG" data-select-val="single-ungu" class="single-swatch w-6 h-6 rounded-full bg-swatch-lilac border border-light-outline-variant"></button>
-                <button type="button" role="radio" aria-checked="false" aria-label="Hitam" data-color-name="Hitam" data-img-src="./images/single-black.PNG" data-select-val="single-hitam" class="single-swatch w-6 h-6 rounded-full bg-swatch-black border border-light-outline-variant"></button>
-                <button type="button" role="radio" aria-checked="false" aria-label="Putih" data-color-name="Putih" data-img-src="./images/single-white.PNG" data-select-val="single-putih" class="single-swatch w-6 h-6 rounded-full bg-swatch-white border border-light-outline-variant"></button>
-                <button type="button" role="radio" aria-checked="true" aria-label="Cokelat" data-color-name="Cokelat" data-img-src="./images/single-brown.PNG" data-select-val="single-cokelat" class="single-swatch w-6 h-6 rounded-full bg-swatch-brown border border-light-outline-variant ring-2 ring-muted-gold ring-offset-1"></button>
+                <button type="button" role="radio" aria-checked="false" aria-label="Pink" data-color-name="Pink Pastel" data-img-src="./images/single-pink.jpg" data-select-val="single-pink" class="single-swatch w-6 h-6 rounded-full bg-swatch-pink border border-light-outline-variant"></button>
+                <button type="button" role="radio" aria-checked="false" aria-label="Ungu" data-color-name="Ungu" data-img-src="./images/single-purple.jpg" data-select-val="single-ungu" class="single-swatch w-6 h-6 rounded-full bg-swatch-lilac border border-light-outline-variant"></button>
+                <button type="button" role="radio" aria-checked="false" aria-label="Hitam" data-color-name="Hitam" data-img-src="./images/single-black.jpg" data-select-val="single-hitam" class="single-swatch w-6 h-6 rounded-full bg-swatch-black border border-light-outline-variant"></button>
+                <button type="button" role="radio" aria-checked="false" aria-label="Putih" data-color-name="Putih" data-img-src="./images/single-white.jpg" data-select-val="single-putih" class="single-swatch w-6 h-6 rounded-full bg-swatch-white border border-light-outline-variant"></button>
+                <button type="button" role="radio" aria-checked="true" aria-label="Cokelat" data-color-name="Cokelat" data-img-src="./images/single-brown.jpg" data-select-val="single-cokelat" class="single-swatch w-6 h-6 rounded-full bg-swatch-brown border border-light-outline-variant ring-2 ring-muted-gold ring-offset-1"></button>
               </div>
             </div>
 
@@ -582,6 +583,17 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
           <span data-design-text-token="label-lg">Pesan Sekarang via WhatsApp</span>
         </a>
+
+        <div class="flex items-center justify-center gap-4 pt-1 text-light-on-surface-variant">
+          <span class="inline-flex items-center gap-1 font-body text-body-sm">
+            <span class="material-symbols-outlined text-body-md text-whatsapp-green" aria-hidden="true">local_shipping</span>
+            <span>Bisa COD</span>
+          </span>
+          <span class="inline-flex items-center gap-1 font-body text-body-sm">
+            <span class="material-symbols-outlined text-body-md text-muted-gold" aria-hidden="true">verified_user</span>
+            <span>Garansi Tukar Baru</span>
+          </span>
+        </div>
       </section>
 
     </main>
@@ -615,9 +627,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <script>
     (function () {
       const WA_NUMBER = '6282117344040';
-      const heroImg = document.getElementById('hero-product-img');
-      const heroLabel = document.getElementById('hero-variant-label');
-      const heroSwatches = document.querySelectorAll('.hero-swatch');
+      const susunImg = document.getElementById('susun-product-img');
+      const susunLabel = document.getElementById('susun-variant-label');
+      const susunSwatches = document.querySelectorAll('.susun-swatch');
+      const susunChooseBtn = document.getElementById('susun-choose-btn');
 
       const singleImg = document.getElementById('single-product-img');
       const singleLabel = document.getElementById('single-variant-label');
@@ -659,25 +672,28 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         if (stickyWaCta) stickyWaCta.href = waUrl;
       }
 
-      heroSwatches.forEach(function (btn) {
+      susunSwatches.forEach(function (btn) {
         btn.addEventListener('click', function () {
-          heroSwatches.forEach(function (s) {
+          susunSwatches.forEach(function (s) {
             s.setAttribute('aria-checked', 'false');
-            s.classList.remove('ring-2', 'ring-muted-gold', 'ring-offset-2');
+            s.classList.remove('ring-2', 'ring-muted-gold', 'ring-offset-1');
           });
           btn.setAttribute('aria-checked', 'true');
-          btn.classList.add('ring-2', 'ring-muted-gold', 'ring-offset-2');
+          btn.classList.add('ring-2', 'ring-muted-gold', 'ring-offset-1');
 
           const colorName = btn.getAttribute('data-color-name');
           const imgSrc = btn.getAttribute('data-img-src');
           const selectVal = btn.getAttribute('data-select-val');
 
-          if (heroImg && imgSrc) {
-            heroImg.src = imgSrc;
-            heroImg.alt = 'ATSAR Stempel Susun 5-in-1 warna ' + colorName + ' beserta botol tinta refill';
+          if (susunImg && imgSrc) {
+            susunImg.src = imgSrc;
+            susunImg.alt = 'Stempel Susun 5-in-1 warna ' + colorName + ' dengan Tinta Refill ATSAR';
           }
-          if (heroLabel && colorName) {
-            heroLabel.textContent = 'Varian Warna: ' + colorName;
+          if (susunLabel && colorName) {
+            susunLabel.textContent = 'Warna: ' + colorName;
+          }
+          if (susunChooseBtn && selectVal) {
+            susunChooseBtn.setAttribute('data-select-package', selectVal);
           }
           if (packageSelect && selectVal) {
             packageSelect.value = selectVal;
