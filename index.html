@@ -1,0 +1,748 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATSAR — Stempel Kaligrafi Arab 5-in-1</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="691524245701a84e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-beige': '#F7F3EE',
+        'soft-sand': '#EAE0D5',
+        'espresso': '#3E2723',
+        'muted-gold': '#C59B48',
+        'whatsapp-green': '#2E7D32',
+        'on-whatsapp-green': '#FFFFFF',
+        'swatch-white': '#FAF9F6',
+        'swatch-lilac': '#9B6BA6',
+        'swatch-black': '#212121',
+        'swatch-pink': '#E8A6B4',
+        'swatch-brown': '#5C3D2E',
+        'light-primary': '#3E2723',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EAE0D5',
+        'light-on-primary-container': '#3E2723',
+        'light-secondary': '#7B5806',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F5E6C4',
+        'light-on-secondary-container': '#3E2723',
+        'light-tertiary': '#2E7D32',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F7F3EE',
+        'light-on-background': '#3E2723',
+        'light-surface': '#F7F3EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FDFBF8',
+        'light-surface-container': '#EAE0D5',
+        'light-surface-container-high': '#E2D5C8',
+        'light-on-surface': '#3E2723',
+        'light-on-surface-variant': '#685852',
+        'light-outline': '#8C7B75',
+        'light-outline-variant': '#D9CCC0',
+        'dark-primary': '#E3BEB8',
+        'dark-on-primary': '#422A26',
+        'dark-primary-container': '#3E2723',
+        'dark-on-primary-container': '#F5E6C4',
+        'dark-secondary': '#EDC069',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#5D4200',
+        'dark-on-secondary-container': '#FFDEA5',
+        'dark-tertiary': '#81C784',
+        'dark-on-tertiary': '#0D3812',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#1A1614',
+        'dark-on-background': '#F7F3EE',
+        'dark-surface': '#1A1614',
+        'dark-surface-container-lowest': '#120F0E',
+        'dark-surface-container-low': '#221D1A',
+        'dark-surface-container': '#2B2522',
+        'dark-surface-container-high': '#352E2A',
+        'dark-on-surface': '#F7F3EE',
+        'dark-on-surface-variant': '#D3C3C0',
+        'dark-outline': '#9C8D8B',
+        'dark-outline-variant': '#504442',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '35px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Playfair+Display:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .landing-shell {
+      max-width: 480px;
+    }
+    .aspect-4-5 {
+      aspect-ratio: 4 / 5;
+    }
+    .arabic-calligraphy {
+      font-family: 'Amiri', serif;
+    }
+  </style>
+</head>
+<body class="bg-soft-sand text-light-on-surface font-body antialiased">
+
+  <div class="landing-shell mx-auto min-h-[884px] bg-warm-beige border-x border-light-outline-variant flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 1. Top Brand Header -->
+    <header class="px-page-margin pt-6 pb-4 flex flex-col items-center text-center gap-2.5 border-b border-light-outline-variant bg-light-surface-container-low">
+      <div class="w-full flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="28" height="28" rx="6" stroke="#C59B48" stroke-width="2"></rect>
+            <path d="M9 10H23V14H13V18H23V22H9V10Z" fill="#3E2723"></path>
+            <rect x="17" y="15" width="6" height="2" fill="#C59B48"></rect>
+          </svg>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-espresso tracking-widest">ATSAR</span>
+        </div>
+
+        <a href="https://instagram.com/by.atsar" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full bg-light-surface-container border border-light-outline-variant px-3 py-1 text-espresso hover:bg-light-surface-container-high transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md text-muted-gold" aria-hidden="true">photo_camera</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">@by.atsar</span>
+        </a>
+      </div>
+
+      <!-- COMPONENT: badge-status -->
+      <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 rounded-full bg-light-secondary-container border border-muted-gold text-light-on-secondary-container px-3 py-1">
+        <span data-design-text-token="label-md" class="font-label text-label-md">Praktis &amp; Rapi untuk Catatan Kajian &amp; Buku Islami</span>
+      </span>
+    </header>
+
+    <main class="flex flex-col gap-section px-page-margin py-6">
+
+      <!-- 2. Hero Section -->
+      <section aria-labelledby="hero-heading" class="flex flex-col gap-5">
+        <div class="flex flex-col gap-3 text-center">
+          <h1 id="hero-heading" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-espresso text-balance">
+            Tulis Lafadz Doa &amp; Kaligrafi Arab Sekali Tekan, Rapi dalam Sekejap!
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Stempel otomatis praktis berisi 5 lafadz mulia (Azza wa Jalla, Shallallahu &#39;alaihi wa sallam, Radhiyallahu &#39;anhu, Radhiyallahu &#39;anha, Rahimahullah). Cocok untuk penuntut ilmu, guru, dan catatan harian.
+          </p>
+        </div>
+
+        <!-- Hero Product Showcase -->
+        <div class="flex flex-col gap-4 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-3">
+          <div class="relative w-full aspect-4-5 rounded-lg overflow-hidden bg-soft-sand">
+            <img id="hero-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBrNJZibfdpiX_U5FG5pzQwxXJk7vWpYKxPTl6k8naYV0YEFsE603f8bzZ_f7RALBCanXUM_hMAb2pX1Wc0VGFnsA9368IaexSlMsiTY-Uae3GPJs0x2-4ueBrQtFot2qTCVVZruJIM5q0vthVzKGT20y2B8F1RCfhs-UkF85PJzQNEciMcZk9Rv0m6oJMdw5jC-aUYErjisMYzBKYRzzjxWMI5O-PFu0g02DJopWqF2sw1l6K4RWFsOrQ" alt="ATSAR Stempel Susun 5-in-1 warna Putih beserta botol tinta refill" class="w-full h-full object-cover transition-opacity duration-surface-enter ease-surface-enter" data-stitch-original-src="947e7ed20e5e459c===../../uploads/img-20261207-wa0082-b7217b.jpg">
+            <div class="absolute top-3 left-3">
+              <span class="inline-flex items-center gap-1 rounded-full bg-espresso text-light-on-primary px-3 py-1 font-label text-label-md">
+                <span class="material-symbols-outlined text-body-md text-muted-gold" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+                <span data-design-text-token="label-md">5-in-1 + Refill</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Interactive Color Variant Selector -->
+          <div class="flex flex-col items-center gap-2.5 pb-1">
+            <p id="hero-variant-label" data-design-text-token="label-md" class="font-label text-label-md text-espresso">
+              Varian Warna: Putih
+            </p>
+            <div class="flex items-center justify-center gap-3" role="radiogroup" aria-label="Pilih warna stempel 5-in-1">
+              <button type="button" role="radio" aria-checked="true" aria-label="Putih" data-color-name="Putih" data-img-src="../../uploads/img-20261207-wa0082-b7217b.jpg" data-select-val="susun-putih" class="hero-swatch w-9 h-9 rounded-full bg-swatch-white border border-light-outline-variant ring-2 ring-muted-gold ring-offset-2 transition-transform duration-state-change ease-state-change active:scale-95"></button>
+              <button type="button" role="radio" aria-checked="false" aria-label="Ungu / Lilac" data-color-name="Ungu / Lilac" data-img-src="../../uploads/img-20261207-wa0080-6ce16c.jpg" data-select-val="susun-lilac" class="hero-swatch w-9 h-9 rounded-full bg-swatch-lilac border border-light-outline-variant transition-transform duration-state-change ease-state-change active:scale-95"></button>
+              <button type="button" role="radio" aria-checked="false" aria-label="Hitam" data-color-name="Hitam" data-img-src="../../uploads/img-20261207-wa0084-068ca6.jpg" data-select-val="susun-hitam" class="hero-swatch w-9 h-9 rounded-full bg-swatch-black border border-light-outline-variant transition-transform duration-state-change ease-state-change active:scale-95"></button>
+              <button type="button" role="radio" aria-checked="false" aria-label="Pink Pastel" data-color-name="Pink Pastel" data-img-src="../../uploads/img-20261207-wa0083-e5b583.jpg" data-select-val="susun-pink" class="hero-swatch w-9 h-9 rounded-full bg-swatch-pink border border-light-outline-variant transition-transform duration-state-change ease-state-change active:scale-95"></button>
+              <button type="button" role="radio" aria-checked="false" aria-label="Cokelat" data-color-name="Cokelat" data-img-src="../../uploads/img-20261207-wa0081-3aa9d5.jpg" data-select-val="susun-cokelat" class="hero-swatch w-9 h-9 rounded-full bg-swatch-brown border border-light-outline-variant transition-transform duration-state-change ease-state-change active:scale-95"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Product Lineup / Paket Produk (2 Variant Cards) -->
+      <section aria-labelledby="lineup-heading" class="flex flex-col gap-4">
+        <div class="flex flex-col gap-1 text-center">
+          <h2 id="lineup-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-espresso">
+            Pilihan Paket Produk ATSAR
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">
+            Tersedia dalam dua varian sesuai kebutuhan catatan Anda
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4">
+          <!-- Varian 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-4">
+            <div class="w-full aspect-4-5 rounded-lg overflow-hidden bg-soft-sand">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAe9MBEODTJsn5LrRsVOnzpq6E-PnK70KdgAq6ZaaEHxwX1oA1hclahX7RDTcc2miDfpJAXq3qEGkO5SRVr_kzcajp0QNiJ0mM1zU7jG1SLdBS21Thx54HhFG3uZNxfhc775aSd1Sd3mYoivKeJyWuvgWjEgSjXXulmYCRcG6Xloa6AaYvN4DK1008KdtMwGVwCEWF1DSYGsqTknNb0ZW1bbY5d2NyTHPwuJ9sLUU5541BcHrQwytyFglue" alt="Stempel Susun 5-in-1 warna Cokelat dengan Tinta Refill ATSAR" class="w-full h-full object-cover" data-stitch-original-src="082027f80c5dddef===../../uploads/img-20261207-wa0081-3aa9d5.jpg">
+            </div>
+            <header class="flex flex-col gap-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center rounded-full bg-light-secondary-container px-2.5 py-0.5 font-label text-label-md text-light-on-secondary-container">
+                  Best Seller • Hemat Rp 60rb
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">
+                  5 Pilihan Warna
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-espresso mt-1">
+                Varian 1: Stempel Susun 5-in-1 + Tinta Refill ATSAR
+              </h3>
+              <div class="flex items-baseline gap-2 pt-0.5">
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-espresso tabular-nums">Rp 129.000</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">Rp 189.000</span>
+              </div>
+            </header>
+
+            <div class="flex flex-col gap-2.5">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                5 stempel kaligrafi Arab tersusun ringkas dalam satu batang, lengkap dengan tinta refill ATSAR:
+              </p>
+              <ul class="grid grid-cols-1 gap-1.5 rounded-lg bg-light-surface-container-low border border-light-outline-variant p-3">
+                <li class="flex items-center justify-between text-espresso">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">1. Azza wa Jalla</span>
+                  <span dir="rtl" lang="ar" class="arabic-calligraphy text-title-lg font-bold text-espresso">عَزَّ وَجَلَّ</span>
+                </li>
+                <li class="flex items-center justify-between text-espresso">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">2. Shallallahu &#39;alaihi wa sallam</span>
+                  <span dir="rtl" lang="ar" class="arabic-calligraphy text-title-lg font-bold text-espresso">صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ</span>
+                </li>
+                <li class="flex items-center justify-between text-espresso">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">3. Radhiyallahu &#39;anhu</span>
+                  <span dir="rtl" lang="ar" class="arabic-calligraphy text-title-lg font-bold text-espresso">رَضِيَ اللهُ عَنْهُ</span>
+                </li>
+                <li class="flex items-center justify-between text-espresso">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">4. Radhiyallahu &#39;anha</span>
+                  <span dir="rtl" lang="ar" class="arabic-calligraphy text-title-lg font-bold text-espresso">رَضِيَ اللهُ عَنْهَا</span>
+                </li>
+                <li class="flex items-center justify-between text-espresso">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">5. Rahimahullah</span>
+                  <span dir="rtl" lang="ar" class="arabic-calligraphy text-title-lg font-bold text-espresso">رَحِمَهُ اللهُ</span>
+                </li>
+              </ul>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                Warna tersedia: Putih, Ungu/Lilac, Hitam, Pink Pastel, Cokelat.
+              </p>
+            </div>
+
+            <footer>
+              <a href="#order-section" data-select-package="susun-putih" class="choose-package-btn w-full inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary py-3 px-5 font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-95">
+                <span data-design-text-token="label-lg">Pilih Stempel Susun 5-in-1 (Rp 129.000)</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Varian 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-4">
+            <div class="w-full aspect-4-5 rounded-lg overflow-hidden bg-soft-sand">
+              <img id="single-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrD8DXdN9H20EzcM7UPJjuElAuOdwglEn5qHgTGxBr7zyUszds0ovNUxF_iw3sBmjggTkaAK_oSwxmDH94ysyeA1RkCINnSuMrJnIuem05kZwR-bYUJ_elfT27IWPMH0LsHP1xYh9anEfIMevlZAsZmkb0Y1J6Hjf8rjo2X1nskTPQLDHNgqoa2q3jvBNVF3Gks0EdOtAPLzB6bXStLdpTCL-e0D7l6tVcfEVLhH8wrHMZjSNQlCrArAA86n" alt="Stempel Single ATSAR dengan Pouch Kanvas Eksklusif dan Tinta Refill" class="w-full h-full object-cover" data-stitch-original-src="0e7ec73bc6e89507===../../uploads/img-20261207-wa0075-642ee2.jpg">
+            </div>
+
+            <!-- Interactive Mini Swatches for Single Stamp -->
+            <div class="flex items-center justify-between gap-2 px-1">
+              <span id="single-variant-label" data-design-text-token="label-md" class="font-label text-label-md text-espresso">
+                Warna: Cokelat
+              </span>
+              <div class="flex items-center gap-2" role="radiogroup" aria-label="Pilih warna stempel single">
+                <button type="button" role="radio" aria-checked="false" aria-label="Pink" data-color-name="Pink Pastel" data-img-src="../../uploads/img-20261207-wa0076-37fcad.jpg" data-select-val="single-pink" class="single-swatch w-6 h-6 rounded-full bg-swatch-pink border border-light-outline-variant"></button>
+                <button type="button" role="radio" aria-checked="false" aria-label="Ungu" data-color-name="Ungu" data-img-src="../../uploads/img-20261207-wa0079-f97a77.jpg" data-select-val="single-ungu" class="single-swatch w-6 h-6 rounded-full bg-swatch-lilac border border-light-outline-variant"></button>
+                <button type="button" role="radio" aria-checked="false" aria-label="Hitam" data-color-name="Hitam" data-img-src="../../uploads/img-20261207-wa0078-b0bd9c.jpg" data-select-val="single-hitam" class="single-swatch w-6 h-6 rounded-full bg-swatch-black border border-light-outline-variant"></button>
+                <button type="button" role="radio" aria-checked="false" aria-label="Putih" data-color-name="Putih" data-img-src="../../uploads/img-20261207-wa0074-b2c852.jpg" data-select-val="single-putih" class="single-swatch w-6 h-6 rounded-full bg-swatch-white border border-light-outline-variant"></button>
+                <button type="button" role="radio" aria-checked="true" aria-label="Cokelat" data-color-name="Cokelat" data-img-src="../../uploads/img-20261207-wa0075-642ee2.jpg" data-select-val="single-cokelat" class="single-swatch w-6 h-6 rounded-full bg-swatch-brown border border-light-outline-variant ring-2 ring-muted-gold ring-offset-1"></button>
+              </div>
+            </div>
+
+            <header class="flex flex-col gap-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center rounded-full bg-light-secondary-container px-2.5 py-0.5 font-label text-label-md text-light-on-secondary-container">
+                  Bundling Pouch • Hemat Rp 30rb
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">
+                  1 Lafadz Pilihan
+                </span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-espresso mt-1">
+                Varian 2: Stempel Single + Pouch &amp; Tinta Refill ATSAR
+              </h3>
+              <div class="flex items-baseline gap-2 pt-0.5">
+                <span data-design-text-token="title-lg" class="font-title text-title-lg text-espresso tabular-nums">Rp 49.000</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">Rp 79.000</span>
+              </div>
+            </header>
+
+            <div class="flex flex-col gap-2.5">
+              <div class="flex items-center justify-between rounded-lg bg-light-surface-container-low border border-light-outline-variant p-3">
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-espresso">Khusus 1 Lafadz Shalawat</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Shallallahu &#39;alaihi wa sallam</span>
+                </div>
+                <span dir="rtl" lang="ar" class="arabic-calligraphy text-title-lg font-bold text-espresso">صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Bodi stempel ergonomis khusus lafadz <span dir="rtl" lang="ar" class="arabic-calligraphy font-bold text-espresso">صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ</span> saja, lengkap dengan pouch serut kanvas berlogo emas ATSAR dan botol tinta refill. Pilihan warna: Pink, Ungu, Hitam, Putih, dan Cokelat.
+              </p>
+            </div>
+
+            <footer>
+              <a id="single-choose-btn" href="#order-section" data-select-package="single-cokelat" class="choose-package-btn w-full inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary py-3 px-5 font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-95">
+                <span data-design-text-token="label-lg">Pilih Stempel Single (Rp 49.000)</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Key Benefits (4 Cards with Icons) -->
+      <section aria-labelledby="benefits-heading" class="flex flex-col gap-4">
+        <div class="flex flex-col gap-1 text-center">
+          <h2 id="benefits-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-espresso">
+            Kenapa Memilih Stempel ATSAR?
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Dirancang khusus untuk kenyamanan mencatat ilmu setiap hari
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-3">
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-4 flex items-start gap-3.5">
+            <div class="w-10 h-10 shrink-0 rounded-full bg-light-secondary-container flex items-center justify-center text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">layers</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-espresso">
+                5 Lafadz Lengkap dalam 1 Genggaman
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Susunan rapi, hemat tempat di tempat pensil maupun tas kajian.
+              </p>
+            </div>
+          </article>
+
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-4 flex items-start gap-3.5">
+            <div class="w-10 h-10 shrink-0 rounded-full bg-light-secondary-container flex items-center justify-center text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">ink_pen</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-espresso">
+                Hasil Cetakan Tajam &amp; Anti Luntur
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Menggunakan tinta khusus berkualitas tinggi agar harakat tetap terbaca jelas.
+              </p>
+            </div>
+          </article>
+
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-4 flex items-start gap-3.5">
+            <div class="w-10 h-10 shrink-0 rounded-full bg-light-secondary-container flex items-center justify-center text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">water_drop</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-espresso">
+                Bisa Diisi Ulang (Refillable)
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Lebih hemat jangka panjang, sudah termasuk botol tinta refill ATSAR.
+              </p>
+            </div>
+          </article>
+
+          <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-4 flex items-start gap-3.5">
+            <div class="w-10 h-10 shrink-0 rounded-full bg-light-secondary-container flex items-center justify-center text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            </div>
+            <div class="flex flex-col gap-0.5">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-espresso">
+                Gratis Pouch Kanvas Eksklusif
+              </h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Praktis dan aman dibawa ke majelis ilmu, kampus, atau kantor.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. How to Use (3 Simple Steps) -->
+      <section aria-labelledby="howto-heading" class="rounded-xl bg-soft-sand border border-light-outline-variant p-5 flex flex-col gap-4">
+        <h2 id="howto-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-espresso text-center">
+          Cara Pakai Praktis (3 Langkah)
+        </h2>
+
+        <ol class="flex flex-col gap-3">
+          <li class="flex items-center gap-3 rounded-lg bg-light-surface-container-lowest p-3.5 border border-light-outline-variant">
+            <span class="w-8 h-8 shrink-0 rounded-full bg-espresso text-light-on-primary flex items-center justify-center font-label text-label-md">1</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-espresso">
+              Pilih lafadz yang diinginkan dari susunan stempel.
+            </p>
+          </li>
+          <li class="flex items-center gap-3 rounded-lg bg-light-surface-container-lowest p-3.5 border border-light-outline-variant">
+            <span class="w-8 h-8 shrink-0 rounded-full bg-espresso text-light-on-primary flex items-center justify-center font-label text-label-md">2</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-espresso">
+              Tekan lembut di atas kertas buku atau catatan kajian.
+            </p>
+          </li>
+          <li class="flex items-center gap-3 rounded-lg bg-light-surface-container-lowest p-3.5 border border-light-outline-variant">
+            <span class="w-8 h-8 shrink-0 rounded-full bg-espresso text-light-on-primary flex items-center justify-center font-label text-label-md">3</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-espresso">
+              Isi ulang tinta refill ATSAR jika hasil mulai memudar.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 6. Customer Testimonials (2 WhatsApp-style Review Cards) -->
+      <section aria-labelledby="testimonials-heading" class="flex flex-col gap-4">
+        <div class="flex flex-col gap-1 text-center">
+          <h2 id="testimonials-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-espresso">
+            Kata Mereka yang Sudah Memakai
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Ulasan asli dari penuntut ilmu &amp; pengajar
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-3">
+          <!-- WA Review 1 -->
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-full bg-light-secondary-container text-espresso flex items-center justify-center font-label text-label-md">
+                  UN
+                </div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-espresso">Ukhti Nadia</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Mahasiswi, Yogyakarta</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-whatsapp-green text-title-md" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+            </div>
+            <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-3 flex flex-col gap-1.5">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-espresso">
+                &#34;MasyaAllah, stempelnya membantu banget pas nyatet kajian ustadz. Hasil cetakannya tajam, nggak bleber di kertas tipis, dan warnanya cakep banget!&#34;
+              </p>
+              <div class="flex items-center justify-end gap-1 text-light-on-surface-variant">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">09:42</span>
+                <span class="material-symbols-outlined text-body-md text-whatsapp-green" aria-hidden="true">done_all</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- WA Review 2 -->
+          <article class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-full bg-light-secondary-container text-espresso flex items-center justify-center font-label text-label-md">
+                  AF
+                </div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-espresso">Ustadz Farhan</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pengajar Diniyah, Bandung</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-whatsapp-green text-title-md" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+            </div>
+            <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-3 flex flex-col gap-1.5">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-espresso">
+                &#34;Alhamdulillah, buku catatan jadi jauh lebih rapi. Desainnya estetik, ada pouch kanvasnya juga jadi gampang dibawa ngajar. Sudah isi ulang sekali masih tetap jelas.&#34;
+              </p>
+              <div class="flex items-center justify-end gap-1 text-light-on-surface-variant">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">14:18</span>
+                <span class="material-symbols-outlined text-body-md text-whatsapp-green" aria-hidden="true">done_all</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 7. Pricing & Order Section (Offer Box) -->
+      <section id="order-section" aria-labelledby="offer-heading" class="rounded-xl bg-light-surface-container-lowest border-2 border-muted-gold p-5 flex flex-col gap-4">
+        <div class="flex flex-col items-center text-center gap-1.5">
+          <span class="inline-flex items-center gap-1 rounded-full bg-light-secondary-container border border-muted-gold px-3 py-1 font-label text-label-md text-light-on-secondary-container">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">local_offer</span>
+            <span>Promo Spesial Hari Ini</span>
+          </span>
+          <h2 id="offer-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-espresso mt-1">
+            Pesan ATSAR Sekarang
+          </h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Tersedia paket Stempel Single &amp; Stempel Susun 5-in-1
+          </p>
+        </div>
+
+        <!-- Dual Tier Price Summary -->
+        <div class="grid grid-cols-2 gap-2.5">
+          <button type="button" data-select-package="single-cokelat" class="choose-package-btn rounded-lg bg-light-surface-container-low border border-light-outline-variant p-3 flex flex-col items-center text-center gap-0.5 hover:border-muted-gold transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-espresso">Stempel Single</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">Rp 79.000</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-espresso tabular-nums">Rp 49.000</span>
+          </button>
+          <button type="button" data-select-package="susun-putih" class="choose-package-btn rounded-lg bg-light-surface-container-low border border-muted-gold p-3 flex flex-col items-center text-center gap-0.5 hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-espresso">Susun 5-in-1</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">Rp 189.000</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-espresso tabular-nums">Rp 129.000</span>
+          </button>
+        </div>
+
+        <!-- Active Selected Price Display -->
+        <div class="flex flex-col items-center justify-center rounded-lg bg-warm-beige border border-light-outline-variant py-4 px-4 gap-1">
+          <span id="offer-normal-price" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant line-through tabular-nums">
+            Harga Normal Rp 189.000
+          </span>
+          <div class="flex items-baseline gap-2">
+            <span id="offer-promo-price" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-espresso tabular-nums">
+              Rp 129.000
+            </span>
+            <span id="offer-savings-badge" class="rounded-full bg-whatsapp-green text-on-whatsapp-green px-2.5 py-0.5 font-label text-label-md">
+              Hemat Rp 60rb
+            </span>
+          </div>
+        </div>
+
+        <!-- Variant Dropdown Selector -->
+        <!-- COMPONENT: select-native -->
+        <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="w-full flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-espresso">Pilih Paket &amp; Warna</span>
+          <select id="package-select" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant text-espresso font-body text-body-md px-4 py-3 focus:border-muted-gold focus:ring-1 focus:ring-muted-gold">
+            <option value="susun-putih" data-normal="Rp 189.000" data-promo="Rp 129.000" data-savings="Hemat Rp 60rb">Stempel Susun 5-in-1 — Putih (Rp 129.000)</option>
+            <option value="susun-lilac" data-normal="Rp 189.000" data-promo="Rp 129.000" data-savings="Hemat Rp 60rb">Stempel Susun 5-in-1 — Ungu / Lilac (Rp 129.000)</option>
+            <option value="susun-hitam" data-normal="Rp 189.000" data-promo="Rp 129.000" data-savings="Hemat Rp 60rb">Stempel Susun 5-in-1 — Hitam (Rp 129.000)</option>
+            <option value="susun-pink" data-normal="Rp 189.000" data-promo="Rp 129.000" data-savings="Hemat Rp 60rb">Stempel Susun 5-in-1 — Pink Pastel (Rp 129.000)</option>
+            <option value="susun-cokelat" data-normal="Rp 189.000" data-promo="Rp 129.000" data-savings="Hemat Rp 60rb">Stempel Susun 5-in-1 — Cokelat (Rp 129.000)</option>
+            <option value="single-cokelat" data-normal="Rp 79.000" data-promo="Rp 49.000" data-savings="Hemat Rp 30rb">Stempel Single + Pouch — Cokelat (Rp 49.000)</option>
+            <option value="single-pink" data-normal="Rp 79.000" data-promo="Rp 49.000" data-savings="Hemat Rp 30rb">Stempel Single + Pouch — Pink Pastel (Rp 49.000)</option>
+            <option value="single-ungu" data-normal="Rp 79.000" data-promo="Rp 49.000" data-savings="Hemat Rp 30rb">Stempel Single + Pouch — Ungu (Rp 49.000)</option>
+            <option value="single-hitam" data-normal="Rp 79.000" data-promo="Rp 49.000" data-savings="Hemat Rp 30rb">Stempel Single + Pouch — Hitam (Rp 49.000)</option>
+            <option value="single-putih" data-normal="Rp 79.000" data-promo="Rp 49.000" data-savings="Hemat Rp 30rb">Stempel Single + Pouch — Putih (Rp 49.000)</option>
+          </select>
+        </label>
+
+        <!-- Primary WhatsApp CTA Button -->
+        <!-- COMPONENT: button-with-icon -->
+        <a id="offer-wa-cta" href="https://wa.me/6282117344040?text=Assalamu&#39;alaikum%2C%20saya%20ingin%20pesan%20ATSAR%20Stempel%20Susun%205-in-1%20-%20Putih%20(Rp%20129.000)" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-whatsapp-green text-on-whatsapp-green px-6 py-3.5 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-gold">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg">Pesan Sekarang via WhatsApp</span>
+        </a>
+
+        <div class="flex items-center justify-center gap-4 pt-1 text-light-on-surface-variant">
+          <span class="inline-flex items-center gap-1 font-body text-body-sm">
+            <span class="material-symbols-outlined text-body-md text-whatsapp-green" aria-hidden="true">local_shipping</span>
+            <span>Bisa COD</span>
+          </span>
+          <span class="inline-flex items-center gap-1 font-body text-body-sm">
+            <span class="material-symbols-outlined text-body-md text-muted-gold" aria-hidden="true">verified_user</span>
+            <span>Garansi Tukar Baru</span>
+          </span>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="px-page-margin py-6 border-t border-light-outline-variant flex flex-col items-center text-center gap-2">
+      <a href="https://instagram.com/by.atsar" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full bg-light-surface-container border border-light-outline-variant px-3.5 py-1.5 text-espresso hover:bg-light-surface-container-high transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-body-md text-muted-gold" aria-hidden="true">photo_camera</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Instagram @by.atsar</span>
+      </a>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-balance">
+        © 2026 ATSAR Stationery. Praktis &amp; Rapi untuk Catatan Kajian.
+      </p>
+    </footer>
+  </div>
+
+  <!-- 8. Sticky Bottom CTA Bar -->
+  <div class="fixed bottom-0 left-0 right-0 z-40 pointer-events-none">
+    <div class="landing-shell mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-3 flex items-center justify-between gap-2 pointer-events-auto">
+      <div class="flex flex-col shrink-0">
+        <span id="sticky-normal-price" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums whitespace-nowrap">Rp 189.000</span>
+        <span id="sticky-promo-price" data-design-text-token="title-md" class="font-title text-title-md text-espresso tabular-nums whitespace-nowrap">Rp 129.000</span>
+      </div>
+      <a id="sticky-wa-cta" href="https://wa.me/6282117344040?text=Assalamu&#39;alaikum%2C%20saya%20ingin%20pesan%20ATSAR%20Stempel%20Kaligrafi%20Arab" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-full bg-whatsapp-green text-on-whatsapp-green px-4 py-2.5 font-label text-label-md whitespace-nowrap transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+        <span data-design-text-token="label-md">Pesan Sekarang via WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const WA_NUMBER = '6282117344040';
+      const heroImg = document.getElementById('hero-product-img');
+      const heroLabel = document.getElementById('hero-variant-label');
+      const heroSwatches = document.querySelectorAll('.hero-swatch');
+
+      const singleImg = document.getElementById('single-product-img');
+      const singleLabel = document.getElementById('single-variant-label');
+      const singleSwatches = document.querySelectorAll('.single-swatch');
+      const singleChooseBtn = document.getElementById('single-choose-btn');
+
+      const packageSelect = document.getElementById('package-select');
+      const offerNormalPrice = document.getElementById('offer-normal-price');
+      const offerPromoPrice = document.getElementById('offer-promo-price');
+      const offerSavingsBadge = document.getElementById('offer-savings-badge');
+      const offerWaCta = document.getElementById('offer-wa-cta');
+
+      const stickyNormalPrice = document.getElementById('sticky-normal-price');
+      const stickyPromoPrice = document.getElementById('sticky-promo-price');
+      const stickyWaCta = document.getElementById('sticky-wa-cta');
+
+      const chooseBtns = document.querySelectorAll('.choose-package-btn');
+
+      function updatePackageUI() {
+        if (!packageSelect) return;
+        const selectedOption = packageSelect.options[packageSelect.selectedIndex];
+        const selectedText = selectedOption.text;
+        const normalPrice = selectedOption.getAttribute('data-normal') || 'Rp 189.000';
+        const promoPrice = selectedOption.getAttribute('data-promo') || 'Rp 129.000';
+        const savings = selectedOption.getAttribute('data-savings') || 'Hemat Rp 60rb';
+
+        if (offerNormalPrice) offerNormalPrice.textContent = 'Harga Normal ' + normalPrice;
+        if (offerPromoPrice) offerPromoPrice.textContent = promoPrice;
+        if (offerSavingsBadge) offerSavingsBadge.textContent = savings;
+
+        if (stickyNormalPrice) stickyNormalPrice.textContent = normalPrice;
+        if (stickyPromoPrice) stickyPromoPrice.textContent = promoPrice;
+
+        const message = encodeURIComponent(
+          "Assalamu'alaikum, saya ingin pesan ATSAR (" + selectedText + ")"
+        );
+        const waUrl = "https://wa.me/" + WA_NUMBER + "?text=" + message;
+        if (offerWaCta) offerWaCta.href = waUrl;
+        if (stickyWaCta) stickyWaCta.href = waUrl;
+      }
+
+      heroSwatches.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          heroSwatches.forEach(function (s) {
+            s.setAttribute('aria-checked', 'false');
+            s.classList.remove('ring-2', 'ring-muted-gold', 'ring-offset-2');
+          });
+          btn.setAttribute('aria-checked', 'true');
+          btn.classList.add('ring-2', 'ring-muted-gold', 'ring-offset-2');
+
+          const colorName = btn.getAttribute('data-color-name');
+          const imgSrc = btn.getAttribute('data-img-src');
+          const selectVal = btn.getAttribute('data-select-val');
+
+          if (heroImg && imgSrc) {
+            heroImg.src = imgSrc;
+            heroImg.alt = 'ATSAR Stempel Susun 5-in-1 warna ' + colorName + ' beserta botol tinta refill';
+          }
+          if (heroLabel && colorName) {
+            heroLabel.textContent = 'Varian Warna: ' + colorName;
+          }
+          if (packageSelect && selectVal) {
+            packageSelect.value = selectVal;
+            updatePackageUI();
+          }
+        });
+      });
+
+      singleSwatches.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          singleSwatches.forEach(function (s) {
+            s.setAttribute('aria-checked', 'false');
+            s.classList.remove('ring-2', 'ring-muted-gold', 'ring-offset-1');
+          });
+          btn.setAttribute('aria-checked', 'true');
+          btn.classList.add('ring-2', 'ring-muted-gold', 'ring-offset-1');
+
+          const colorName = btn.getAttribute('data-color-name');
+          const imgSrc = btn.getAttribute('data-img-src');
+          const selectVal = btn.getAttribute('data-select-val');
+
+          if (singleImg && imgSrc) {
+            singleImg.src = imgSrc;
+            singleImg.alt = 'Stempel Single ATSAR warna ' + colorName + ' dengan Pouch Kanvas Eksklusif';
+          }
+          if (singleLabel && colorName) {
+            singleLabel.textContent = 'Warna: ' + colorName;
+          }
+          if (singleChooseBtn && selectVal) {
+            singleChooseBtn.setAttribute('data-select-package', selectVal);
+          }
+          if (packageSelect && selectVal) {
+            packageSelect.value = selectVal;
+            updatePackageUI();
+          }
+        });
+      });
+
+      chooseBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const val = btn.getAttribute('data-select-package');
+          if (packageSelect && val) {
+            packageSelect.value = val;
+            updatePackageUI();
+          }
+        });
+      });
+
+      if (packageSelect) {
+        packageSelect.addEventListener('change', updatePackageUI);
+      }
+      updatePackageUI();
+    })();
+  </script>
+
+
+</body></html>
